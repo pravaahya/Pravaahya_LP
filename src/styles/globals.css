@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:wght@400;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+
+  html,
+  body {
+    overflow-x: hidden;
+    background-color: #F4F1EA;
+    /* Raw Silk */
+    color: #546A76;
+    /* River Stone */
+    -webkit-tap-highlight-color: transparent;
+    font-family: 'Montserrat', sans-serif;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: 'Playfair Display', serif;
+    color: #003459;
+    /* Midnight Flow */
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary text-background hover:bg-primary-hover rounded-sm uppercase tracking-widest text-xs font-semibold px-8 py-3 transition-colors min-h-[44px] min-w-[44px] flex items-center justify-center;
+  }
+
+  .btn-secondary {
+    @apply border border-primary text-primary hover:bg-primary hover:text-background rounded-sm uppercase tracking-widest text-xs px-8 py-3 transition-all min-h-[44px] min-w-[44px] flex items-center justify-center;
+  }
+
+  .section-padding {
+    @apply py-16 md:py-24 px-6 md:px-12 lg:px-24;
+  }
+}
